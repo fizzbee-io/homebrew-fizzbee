@@ -1,14 +1,14 @@
 class Fizzbee < Formula
   desc "A formal specification language and model checker to specify distributed systems."
   homepage "https://github.com/fizzbee-io/fizzbee"
-  version "0.5.4"
+  version "0.6.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/fizzbee-io/fizzbee/releases/download/v0.5.4/fizzbee-v0.5.4-macos_arm.tar.gz"
-    sha256 "2091d0a1bf5acc41015f8644cbaf5ec853ed0c88283a7f94d615135a6c8a441c"
+    url "https://github.com/fizzbee-io/fizzbee/releases/download/v0.6.0/fizzbee-v0.6.0-macos_arm.tar.gz"
+    sha256 "0488488dcca4c9dc56e830ae50ab51a9a23c5667bdf2ea12a24aabf08dbacb09"
   else
-    url "https://github.com/fizzbee-io/fizzbee/releases/download/v0.5.4/fizzbee-v0.5.4-macos_x86.tar.gz"
-    sha256 "e9133999d2e647dc54ae6cc7160ce11c21581bf859b559aaa6d3409f3fd59fe3"
+    url "https://github.com/fizzbee-io/fizzbee/releases/download/v0.6.0/fizzbee-v0.6.0-macos_x86.tar.gz"
+    sha256 "ba67cd83938ec32db5f8ad64401c7f9e474ce6fda6fe1fe31049cda9d27b7b73"
   end
 
   def install
